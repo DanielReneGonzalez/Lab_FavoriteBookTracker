@@ -51,5 +51,5 @@ void Book::displayBook() const {
     cout << "\nBook Information:\n";
     cout << "Title: " << title << endl;
     cout << "Author: " << author << endl;
-    cout << "Page Count: " << pageCount << "Pages\n";
+    cout << "Page Count: " << pageCount << " Pages\n";
 }
