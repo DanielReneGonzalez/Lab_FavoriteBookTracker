@@ -11,7 +11,7 @@ using namespace std;
 int main() {
     Book newBook;
 
-    string title, host;
+    string title, author;
     int pageCount;
 
     cout << "Enter Book Title: ";
