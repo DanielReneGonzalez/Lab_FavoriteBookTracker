@@ -3,4 +3,4 @@ project(Lab_FavoriteBookTracker)
 
 set(CMAKE_CXX_STANDARD 23)
 
-add_executable(Lab_FavoriteBookTracker main.cpp)
+add_executable(Lab_FavoriteBookTracker main.cpp Book.cpp Book.h)
