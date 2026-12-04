@@ -21,7 +21,7 @@ int main() {
     getline(cin, author);
 
     cout << "Enter Page Count: ";
-    getline(cin, pageCount);
+    cin >> pageCount;
 
     newBook.setTitle(title);
     newBook.setAuthor(author);
