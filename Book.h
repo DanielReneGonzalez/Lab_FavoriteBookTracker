@@ -4,7 +4,7 @@
 //
 //
 
-#prama once
+#pragma once
 #include <string>
 using namespace std;
 
@@ -25,7 +25,7 @@ class Book {
 
         string getTitle() const;
         string getAuthor() const;
-        in getPageCount() const;
+        int getPageCount() const;
 
         void displayBook() const;
 
