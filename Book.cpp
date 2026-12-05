@@ -1,9 +1,7 @@
 // Book.cpp
 // Author: Daniel Gonzalez
 // Date: 12-3-26
-// Purpose:
-//
-//
+// Purpose: Implements the Book class methods
 
 #include "Book.h"
 #include <iostream>
@@ -23,6 +21,7 @@ Book::Book(string t, string a, int p) {
     pageCount = p;
 }
 
+// Setters
 void Book::setTitle(string t) {
     title = t;
 }
@@ -35,6 +34,7 @@ void Book::setPageCount(int p) {
     pageCount = p;
 }
 
+// Getters
 string Book::getTitle() const {
     return title;
 }
@@ -47,6 +47,7 @@ int Book::getPageCount() const {
     return pageCount;
 }
 
+// Displays the book's information
 void Book::displayBook() const {
     cout << "\nBook Information:\n";
     cout << "Title: " << title << endl;
